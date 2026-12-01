@@ -1,0 +1,5 @@
+*.o
+*.dSYM/
+Lab_10_2_B
+UnitTest_10_2_B
+.DS_Store
